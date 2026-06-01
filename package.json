@@ -1,0 +1,14 @@
+{
+  "name": "ezy-money-ticket-bot",
+  "version": "4.0.0",
+  "description": "EZY MONEY Ticket System Bot - Prefix Commands",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "better-sqlite3": "^11.6.0",
+    "discord-html-transcripts": "^3.2.0"
+  }
+}
